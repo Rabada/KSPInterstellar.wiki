@@ -1,3 +1,9 @@
+1. [Pods] (#Pods)
+1. [Propulsion] (#Propulsion)
+1. [Aerodynamics] (#Aerodynamics)
+1. [Utility] (#Utility)
+1. [Science] (#Science)
+
 ## Pods
 * [[Computer Core]] - Computerized control part that can become artificially intelligent and perform its own science research.
 
@@ -56,7 +62,6 @@
 * [Dual Technique Magnetometer](wiki/Dual-Technique-Magnetometer) - Survey planetary magnetic fields and look for Antimatter in radiation belts
 * [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer) - Survey planets for Uranium and Thorium deposits
 * [[Liquid Chromatograph Mass Spectrometer]] - Determine the composition of oceans.
-
 
 
 
