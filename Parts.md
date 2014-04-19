@@ -11,10 +11,8 @@
 * [Plasma Engine](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma
 * [Solar Sail](wiki/Solar Sails) - Uses light to propel your craft
 * [[ATTILA Thruster]] - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
-
 ### FTL Propulsion
 * [Alcubierre Drive](wiki/Alcubierre-Drive) - Translates a spacecraft through space without altering its physical momentum
-
 ### Resource Storage
 * [[Ammonia Storage Tank]]
 * [[Antimatter Containment Device]] - Store Antimatter
@@ -28,12 +26,19 @@
 * [[Water Storage Tank]]
 
 ## Aerodynamics
+* [[Atmospheric Scoop]] - Scoop resources from the local atmosphere
 
 ## Utility
 
 ### Energy Production
 * [Reactors](wiki/Reactors) - Uses special fuel to generate energy long-term. Can be Fission, Fusion or Antimatter.
 * [Electrical Generators](wiki/Electrical-Generators) - Takes power from a reactor and produces electrical energy.
+### Thermal Management
+* [[Radiators]] - Dissipate waste heat into space
+* [[Intake Pre-cooler]] - A modification to the stock part.  Now it cools intake air to reduce engine overheating at high speeds.
+### Resource Gathering
+* [[Antimatter Collectors]] - Gather Antimatter from radiation belts
+* [[ISRU Refinery]] (and Inline Refinery) - Resource gathering from planetary surfaces
 
 ## Science
 
@@ -46,18 +51,11 @@
 * [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer) - Survey planets for Uranium and Thorium deposits
 * [[Liquid Chromatograph Mass Spectrometer]] - Determine the composition of oceans.
 
-### Resource Gathering
-* [[Antimatter Collectors]] - Gather Antimatter from radiation belts
-* [[Atmospheric Scoop]] - Scoop resources from the local atmosphere
-* [[ISRU Refinery]] (and Inline Refinery) - Resource gathering from planetary surfaces
+
 * [[Microwave Power Transceivers]] - Transmit or receive microwave beamed power
-* [[Science Lab]] - Perform science research, produce antimatter or centrifuge deuterium
 
 
 
-### Science
 
 
-### Thermal Management
-* [[Radiators]] - Dissipate waste heat into space
-* [[Intake Pre-cooler]] - A modification to the stock part.  Now it cools intake air to reduce engine overheating at high speeds.
+
