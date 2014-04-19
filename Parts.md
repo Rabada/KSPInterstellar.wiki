@@ -1,4 +1,4 @@
-## Pods
+### Pods
 * [[Computer Core]] - Computerized control part that can become artificially intelligent and perform its own science research.
 
 ## Propulsion
@@ -32,9 +32,10 @@
 
 ## Utility
 
-### Energy Production
+### Energy Production and Transmission
 * [Reactors](wiki/Reactors) - Uses special fuel to generate energy long-term. Can be Fission, Fusion or Antimatter.
 * [Electrical Generators](wiki/Electrical-Generators) - Takes power from a reactor and produces electrical energy.
+* [[Microwave Power Transceivers]] - Transmit or receive microwave beamed power
 
 ### Thermal Management
 * [[Radiators]] - Dissipate waste heat into space
@@ -46,6 +47,7 @@
 
 ## Science
 
+### Career Mode Science Parts
 * [[IR Telescope]] - explore the [distant reaches of the universe](https://en.wikipedia.org/wiki/Hubble_deep_field) with this Infra-red Telescope
 * [[Science Lab]] - Perform science research, produce antimatter or centrifuge deuterium
 * [[Double-C Seismic Accelerometer]] - Preform impactor type experiments.  Replaces stock accelerometer function.
@@ -54,10 +56,6 @@
 * [Dual Technique Magnetometer](wiki/Dual-Technique-Magnetometer) - Survey planetary magnetic fields and look for Antimatter in radiation belts
 * [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer) - Survey planets for Uranium and Thorium deposits
 * [[Liquid Chromatograph Mass Spectrometer]] - Determine the composition of oceans.
-
-
-* [[Microwave Power Transceivers]] - Transmit or receive microwave beamed power
-
 
 
 
