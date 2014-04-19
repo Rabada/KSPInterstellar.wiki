@@ -4,7 +4,7 @@
 1. [Utility] (#utility)
 1. [Science] (#science)
 
-## Pods
+## **Pods**
 * [[Computer Core]] - Computerized control part that can become artificially intelligent and perform its own science research.
 
 ## Propulsion
