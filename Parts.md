@@ -1,8 +1,8 @@
-1. [Pods] (#Pods)
-1. [Propulsion] (#Propulsion)
-1. [Aerodynamics] (#Aerodynamics)
-1. [Utility] (#Utility)
-1. [Science] (#Science)
+1. [Pods] (#pods)
+1. [Propulsion] (#propulsion)
+1. [Aerodynamics] (#aerodynamics)
+1. [Utility] (#utility)
+1. [Science] (#science)
 
 ## Pods
 * [[Computer Core]] - Computerized control part that can become artificially intelligent and perform its own science research.
