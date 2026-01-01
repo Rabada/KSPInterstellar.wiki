@@ -24,8 +24,8 @@ EELOO MOHO         multiplier = 25<br>
 DRES               multiplier = 9.25<br>
 KERBIN             multiplier = 0.5<br>
 
-Max science for first impact with one detector is 50*multiplier.<br>
-Max science for first impact with multiple detectors is 3.5*50*multiplier
+Max science for first impact with one detector is 50\*multiplier.<br>
+Max science for first impact with multiple detectors is 3.5\*50\*multiplier
 
 This type of experiment does not work with the typical biomes (or lack of biomes) that each planet/moon has.  Instead it depends on the relative location of where the detectors have landed.  For example, on Duna you can get 375 science for first impact, if you use one detector. _Or_ 1312.5 science if you use six detectors (assuming you have landed data collection probes at the following locations: 0 degrees longitude, 90 degrees longitude, 180 degrees longitude, 270 degrees longitude, north pole, south pole).  This apparently works regardless of whether or not a planet has been given biomes by Squad (e.g. it will work on Duna, Eeloo, where ever.)
 
